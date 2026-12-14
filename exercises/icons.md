@@ -340,6 +340,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `sublist`: Two sheets of paper have ticks and squiggly lines on them.
 - `sum-of-multiples`: Four tiles in a grid show a green plus, a red minus, a blue multiplication sign and a yellow equals sign.
 - `swift-scheduling`: A calendar with coloured cells has a yellow lightning bolt across its corner.
+- `tag-catalog`: A silver penlight shines a yellow beam onto a red, a blue and a green tag that overlap on one loop of string.
 - `take-a-number`: A purple 7, a left-pointing arrow, and a purple 8 — a number being decremented/queued.
 - `template-escaper`: A woman in blue dungarees holding up a yellow sign with three white stars, beside a wooden bench with a white card of three dark-blue stars, a tin of blue paint and a brush.
 - `the-farm`: A farmer in blue overalls standing beside a yellow tractor.
