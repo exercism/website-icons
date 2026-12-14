@@ -134,6 +134,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `gross-store`: A person in a green apron carrying shopping bags in front of a green-awninged corner shop.
 - `guessing-game`: Two overlapping white discs — one with a blue question mark, one with a blue numeral 5.
 - `hamming`: A blue and green strand of DNA twists across the circle.
+- `handler-hierarchy`: A conductor in a dark tailcoat raises a baton on a low podium beside a music stand with an open score, facing three smaller musicians who hold brass horns with a red mute, a yellow ribbon and a blue bell.
 - `hangman`: A purple gallows is drawn above the partly filled word "S _ _ _ K".
 - `health-statistics`: A large red heart with a white medical cross, with a small green/orange/red bar chart in front of it.
 - `hello-world`: A globe shows green continents, trees and a mountain, with small clouds around it.
