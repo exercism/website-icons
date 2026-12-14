@@ -270,6 +270,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `raindrops`: A single drop falls towards blue water with ripples.
 - `rational-numbers`: A wooden abacus with coloured beads.
 - `react`: A white spreadsheet page has a green grid in the middle.
+- `read-only-schema`: A blue-and-white blueprint inside a glass display case on a dark wooden pedestal, with a brass padlock on the case and a red velvet rope on brass posts in front.
 - `rectangles`: A dotted rectangle with corner handles has a green plus sign at its corner.
 - `recursive-functions`: A purple line diagram: a diamond containing f(x) with an input arrow on the left, an output arrow on the right, and a circular arrow looping back underneath.
 - `recycling-robot`: A robot with a blue screen face and smiling eyes holding a green glass bottle in one hand and a red can in the other, under a green recycling symbol.
