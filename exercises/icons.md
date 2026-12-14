@@ -351,6 +351,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `tournament`: A girl in a purple top stands beside a football goal, with a ball and a traffic cone.
 - `tracks-on-tracks-on-tracks`: A yellow-and-grey locomotive pulling a green flatbed freight wagon along a track.
 - `train-driver`: A train driver in a blue cap, blue overalls and a red shirt standing in front of a yellow diesel locomotive pulling a green wagon.
+- `trait-composer`: A yellow duck in red diving goggles and blue swim fins spreads large white wings on a pond bank, between two wooden medallions marked with a blue wave and a white wing.
 - `tram`: A blue-and-white tram with its pantograph touching an overhead wire, on a straight track. Drawn with heavier black outlines than most icons.
 - `translation-service`: A blue-screened robot with two flashcards above it — a yellow A and a green 文 (translation symbols).
 - `transpose`: The letters "ABC" over "DE" are written in purple type.
