@@ -75,7 +75,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `cricket-oval`: A blonde cricketer in whites, cap and batting pads holding a bat beside a set of stumps, with a green-roofed pavilion with a clock tower and pennants behind.
 - `crypto-square`: A document is wrapped in a chain with a yellow padlock.
 - `csv-builder`: A white document sheet with a folded corner, filled with a table whose first column of cells is green.
-- `currency-value`: A smiling merchant in a teal apron behind a striped-awning market stall holds up a green banknote and a pocket balance with a gold coin, beside a crate of apples with a price tag.
+- `currency-value`: A smiling merchant in a teal apron behind a striped-awning market stall holds up a green banknote and a pocket balance with a stack of gold coins, beside a crate of apples with a price tag.
 - `custom-set`: Purple curly braces surround a small group of purple hexagons.
 - `custom-signs`: An empty blackboard/chalkboard in a wooden frame, hanging from a cord.
 - `dancing-dots`: A browser window containing a graphics editor: a smiling face on a white canvas with a colour swatch palette down the right side.
