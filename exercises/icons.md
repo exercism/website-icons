@@ -279,6 +279,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `relative-distance`: A family tree shows a crowned yellow figure at the top, purple circles below, and pink and purple circles below those, with a red heart in the middle.
 - `remote-control-cleanup`: A woman in an orange jumpsuit holding a pressure-washer wand beside a red car, with a blue washer unit at her feet.
 - `remote-control-competition`: A red-and-black quad bike on a brown dirt mound (same scene as `building-telemetry`).
+- `request-builder`: A blue bench vise on a wooden workbench grips a brass frame with a gear in it, with a red screwdriver, a yellow wrench and a green oil can beside it.
 - `resistor-color`: A white circle holds one red dot.
 - `resistor-color-duo`: A white circle holds a red dot above a blue dot.
 - `resistor-color-tolerance`: A white circle holds red, blue, green and orange dots, with a small sparkle.
