@@ -69,7 +69,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `command-dispatcher`: A smiling florist in an apron stands behind a wooden counter and holds a bouquet, with flowers in vases beside her.
 - `community-garden`: A garden scene: sun and cloud, white picket fence, a red wheelbarrow of soil, flowering shrubs and a blue watering can.
 - `complex-numbers`: The purple expression "a+b*i" is written in bold type.
-- `connect`: A map-like blue grid of connected nodes has a red circle at one end.
+- `connect`: A blue lattice in the shape of a map has yellow, blue and red circles joined by dark lines.
 - `coordinate-transformation`: A desktop monitor displaying a design/analytics canvas with a pie chart and coloured rectangles.
 - `cricket-oval`: A blonde cricketer in whites, cap and batting pads holding a bat beside a set of stumps, with a green-roofed pavilion with a clock tower and pennants behind.
 - `crypto-square`: A document is wrapped in a chain with a yellow padlock.
@@ -175,7 +175,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `last-will`: A legal document with a red rosette seal and a hand signing it with a red pen.
 - `leap`: A wall calendar with a red exclamation mark in a speech bubble.
 - `ledger`: A grey printer prints a page.
-- `lens-person`: A camera lens with a blue centre.
+- `lens-person`: A grey camera lens with a bright blue glass centre.
 - `library-fees`: A woman in glasses and a purple top behind a tall stack of coloured books.
 - `lighthouse-keeper`: A woman in a lilac hijab and red patterned jumper peers through a yellow brass telescope beside a triple window looking out on a red ship and a sailboat, an open book on a desk below.
 - `line-up`: Two yellow tickets, the top one printed with "162nd".
@@ -194,7 +194,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `mask-credit-card`: A blue credit card with masked digits, partly covered by a large yellow padlock.
 - `master-mixologist`: A bartender in a striped shirt at a bar counter, bottles lined up on the shelves behind.
 - `matching-brackets`: Purple square brackets surround purple curly braces.
-- `matrix`: A hooded figure in dark sunglasses stands in front of falling green code.
+- `matrix`: A smiling person in dark sunglasses and a grey jacket stands in front of falling green code on a dark circle.
 - `mazy-mice`: A grey mouse and a wedge of Swiss cheese at the foot of a square white maze.
 - `meetup`: A man and a woman stand at a table with drinks, with a wall clock above them.
 - `mensch-aergere-dich-nicht`: The *Ludo*-style board game viewed from above: four coloured home corners (green, orange, red, blue) with pieces, on a tan board.
@@ -241,7 +241,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `phone-number-analysis`: A cream spiral-bound address book with a telephone handset symbol on the cover and coloured index tabs.
 - `piecing-it-together`: Four jigsaw pieces in blue, yellow, pink and green fit together into a square.
 - `pig-latin`: A card shows the words "pig latin" and below them "igpay atinlay".
-- `pipeline-filter`: A hand drops shapes into a teal machine on a table, with coloured trays beside it.
+- `pipeline-filter`: A hand slots an orange cartridge into a teal machine, with spare cartridges stacked beside it, mixed shapes going in and gold balls coming out.
 - `pipeline-runner`: A woman in a cream outfit holds out her arm with a hawk perched on it.
 - `pizza-order`: A whole pepperoni pizza seen from above, one slice pulled away with stretching cheese.
 - `pizza-pricing`: Identical whole-pizza-with-pulled-slice illustration.
@@ -257,7 +257,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `prime-number`: The words Prime number in bold purple monospace on two lines.
 - `prism`: A laser on a stand shines a red beam through two glass prisms.
 - `promises`: A purple line-art hand with a finger raised, as in a pinky-promise gesture.
-- `protein-translation`: Green and red butterfly-shaped molecules float with small coloured flecks around them.
+- `protein-translation`: A green and a red chromosome-shaped molecule float on the blue circle, with small yellow and blue flecks around them.
 - `proverb`: A sandy-coloured castle with towers and a red door stands on a green hill.
 - `pythagorean-triplet`: A wooden set square triangle.
 - `quayside-crew`: A dock worker in white overalls and a red shirt on a quay beside wooden crates, with a crane hook lowering another crate and a blue-hulled cargo ship behind.
@@ -288,11 +288,11 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `roll-the-die`: A blue-robed white-bearded wizard casting a spell, with a yellow star-burst of magic coming from his staff.
 - `roman-numerals`: The roman numeral "VII" is written in dark navy serif type.
 - `rotational-cipher`: A barcode card has two curved arrows around it that form a cycle.
-- `route-matcher`: A blond person with glasses sits behind a green table that shows numbered cards and tiles.
+- `route-matcher`: A smiling card player in glasses sits at a green table with a row of cards, one of them a red asterisk wildcard.
 - `rpn-calculator`: A four-panel grid of calculator operators: green +, red −, blue × and yellow =.
 - `run-length-encoding`: The letters "RLE" are written in bold purple type.
 - `saddle-points`: A brown leather horse saddle.
-- `safe-macro-expander`: A man in a green waistcoat stands behind a desk with a ticket, a document and a small rocket under a glass dome.
+- `safe-macro-expander`: A clerk slots a blue name tile into a blank on a large letter, with a firework under a glass bell jar beside him.
 - `salary-calculator`: A grey calculator standing on and behind stacks of green dollar bills.
 - `santas-helper`: A red Santa hat with a white fur brim and pompom.
 - `satellite`: Two yellow satellites float in space on a dark blue circle with sparkles.
@@ -309,7 +309,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `secure-munchester-united`: A white desktop printer with a printed page emerging from the top.
 - `semi-structured-logs`: A stack of cut wooden logs with a bow saw (same motif as `log-levels`).
 - `series`: The number "49142" is written in bold purple type.
-- `sgf-parsing`: A red ball sits on a diamond-shaped grid.
+- `sgf-parsing`: A large red ball sits on a tilted white grid, like a stone on a game board.
 - `shopping`: A person in a grey jacket carrying multiple coloured shopping bags in front of a striped-awning shopfront.
 - `short-fibonacci`: A purple line-art golden spiral over a Fibonacci rectangle grid, with small dots and a plus mark.
 - `sieve`: A yellow funnel with sheets of paper dropping into it.
@@ -359,7 +359,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `two-product-production-decision`: An industrial factory complex: red-and-white striped chimneys, saw-tooth roofs and pipework, with a smoke puff.
 - `uri-inspector`: A man with glasses holds scissors and a green film strip over a desk, with a film reel beside him.
 - `valentines-day`: A bunch of heart-shaped balloons on strings — cyan, pink, yellow and green — with small red hearts floating around.
-- `variable-length-quantity`: A tree diagram has an orange circle at the top, joined to red and orange circles below.
+- `variable-length-quantity`: A binary tree diagram has one red circle at the top, two orange circles below it and four red circles at the bottom.
 - `vehicle-purchase`: A hand holding out folded green banknotes above a small red car (same as `car-purchase`).
 - `weather-forecast`: A weather presenter in a white coat pointing with a stick at a forecast board showing 20° and 21° with rain clouds.
 - `weather-report`: A rain cloud with a sun behind it, and a document showing a table in front.
