@@ -69,6 +69,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `command-dispatcher`: A smiling florist in an apron stands behind a wooden counter and holds a bouquet, with flowers in vases beside her.
 - `community-garden`: A garden scene: sun and cloud, white picket fence, a red wheelbarrow of soil, flowering shrubs and a blue watering can.
 - `complex-numbers`: The purple expression "a+b*i" is written in bold type.
+- `config-unpacker`: An open teal suitcase on a wooden bench, with a silver gear, a brass key and an orange power plug unpacked in a row beside it.
 - `connect`: A blue lattice in the shape of a map has yellow, blue and red circles joined by dark lines.
 - `coordinate-transformation`: A desktop monitor displaying a design/analytics canvas with a pie chart and coloured rectangles.
 - `cricket-oval`: A blonde cricketer in whites, cap and batting pads holding a bat beside a set of stumps, with a green-roofed pavilion with a clock tower and pennants behind.
