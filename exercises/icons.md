@@ -181,6 +181,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `line-up`: Two yellow tickets, the top one printed with "162nd".
 - `linked-list`: Four red and orange circles are joined in a row.
 - `list-ops`: A notepad has a grey gear in its corner.
+- `log-analyzer`: A tired engineer in a yellow hoodie holds a coffee mug at a wooden desk, beside a dark monitor with green and red log lines and a grey server tower with a lit red warning beacon on top.
 - `log-levels`: A stack of cut wooden logs with a bow saw resting against them.
 - `logs-logs-logs`: A larger stack of cut logs with a bow saw — same motif, wider pile.
 - `low-power-embedded-game`: A grey handheld game console with a green screen, D-pad and two round buttons.
