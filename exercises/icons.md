@@ -362,6 +362,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `two-bucket`: A yellow bucket tips and pours yellow liquid.
 - `two-fer`: A man and a woman stand side by side, each holding a jigsaw piece, one red and one yellow.
 - `two-product-production-decision`: An industrial factory complex: red-and-white striped chimneys, saw-tooth roofs and pipework, with a smoke puff.
+- `unicode-inspector`: A smiling, bearded typesetter in round glasses and a dark-blue apron stands at a wooden workbench, holding a brass magnifying glass over the wide "é" block in a row of printing blocks that spell "Hé!", beside a small tray of sorted blocks.
 - `unit-registry`: A brass balance scale on a wooden workbench weighs a red thermometer against a yellow coiled tape measure, with a green reference binder with coloured divider tabs behind it.
 - `uri-inspector`: A man with glasses holds scissors and a green film strip over a desk, with a film reel beside him.
 - `valentines-day`: A bunch of heart-shaped balloons on strings — cyan, pink, yellow and green — with small red hearts floating around.
