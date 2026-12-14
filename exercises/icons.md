@@ -366,6 +366,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `weather-report`: A rain cloud with a sun behind it, and a document showing a table in front.
 - `weighing-machine`: A pair of bare feet standing on a round white bathroom scale with a red needle.
 - `welcome-to-tech-palace`: A shopping-mall/electronics store with a yellow LED "TECH" sign, glass frontage, cars parked outside and a shopping-cart sign.
+- `windowed-stream`: A blue stream winds through a green meadow carrying orange, yellow and red autumn leaves, and a wooden footbridge arches over it, framing two of the leaves.
 - `windowing-system`: Three cascading blue browser/application windows stacked in front of one another.
 - `wine-cellar`: A green wine bottle tipped over, pouring a golden drop into three filled white-wine glasses on a tan surface.
 - `wizards-and-warriors`: A bearded wizard in a pointed hat with a staff, beside an armoured warrior with a sword and round shield.
