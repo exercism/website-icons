@@ -1,0 +1,379 @@
+# Exercise icon descriptions
+
+This file describes what each exercise icon in this folder shows, so that people and tools can tell which icons exist and what they depict.
+Each entry gives the icon's slug (the file name without `.svg`) and a short description.
+
+- `accumulate`: A smiling orange squirrel sits holding an acorn.
+- `acronym`: The purple words TCP, SQL, CSS, API and PHP are scattered across the blue circle.
+- `affine-cipher`: A barcode on a sign stands in a desert with sand dunes, pyramids, a yellow sun and camels.
+- `all-your-base`: A helicopter flies above an oil rig tower, a hangar and a green tent on a green hill.
+- `allergies`: The side view of a pale yellow head has red spots across the face and neck.
+- `alphametics`: The purple sum "SEND + MORE = MONEY" is written in spaced letters on the blue circle.
+- `amusement-park`: A pink-and-white fairground ticket booth with yellow pennant flags and a rope-and-post queue line; a yellow arrow sign points to the entrance.
+- `amusement-park-improvements`: A young man in a white T-shirt stands at a rope-and-post queue barrier, a Ferris wheel and ride canopy behind him.
+- `anagram`: A brown ear on the left with blue sound waves coming towards it.
+- `anagrams`: An open book with red covers and blank ruled pages, tilted in three-quarter view.
+- `annalyns-infiltration`: A girl in a black cloak with long green pigtails stands before a moonlit castle silhouette on a dusky blue-grey circle.
+- `annalyns-infiltration2`: A girl in a black cloak with long green pigtails stands before a moonlit castle silhouette, with a purple numeral 2 in a white badge at the upper right.
+- `appointment-time`: A wall calendar with a red spiral-bound header and a grid with a few cells coloured cyan, green and yellow, with a round analogue clock overlapping its lower-right corner.
+- `armstrong-numbers`: An astronaut in a white spacesuit stands beside a small US flag on a deep blue circle with a tiny Earth behind.
+- `array-loops`: Two purple outlined rectangles connected by two curved purple arrows forming a cycle. No blue circle.
+- `assembly-line`: A yellow robotic arm lowering onto a red car body on a grey roller conveyor.
+- `atbash-cipher`: A white card with a black barcode on the blue circle.
+- `attack-of-the-trolls`: The black-and-white "trollface" meme grinning large, with three smaller crumpled troll faces scattered around it.
+- `authentication-system`: A smiling person behind a blue laptop showing a masked password (`* * —`), with a yellow padlock beside them.
+- `baffling-birthdays`: A wall calendar sits behind a pink birthday cake with two lit candles.
+- `bandwagoner`: A basketball player in a yellow "2" jersey dribbling an orange ball beside a blue-posted hoop and backboard.
+- `bank-account`: A grey classical bank building with columns stands on a green hill.
+- `basics`: Three children's alphabet blocks — yellow A, green B, red C — stacked in a pyramid.
+- `basketball-website`: A browser window with a wireframe page layout and selection handles, an orange basketball overlapping the top-right corner, and a mouse cursor.
+- `bass-bearings`: Sailing boats with candy-striped sails on blue water, crossing in front of a grey steel arch bridge; a yellow sun hangs at the upper left.
+- `beauty-salon-goes-global`: Two smiling women side by side; the blonde one holds a hair dryer, the other stands in a cream top.
+- `beer-song`: A bottle pours golden beer into a glass mug with a foamy head.
+- `bettys-bike-shop`: A browser window showing a shop page with an image and a pie chart, with a red road bike in front of it.
+- `binary`: A blue rounded square holds rows of 0 and 1 digits.
+- `binary-search`: A blue browser window shows a code symbol inside a large magnifying glass.
+- `binary-search-tree`: A yellow circle at the top connects to two orange circles, which connect to three red circles below.
+- `bird-count`: A blue bird perched on a wooden plank beside a white birdhouse with a red pitched roof.
+- `bird-watcher`: A black-and-white woodpecker with a red crest clinging to a brown tree trunk with sprouting leaves.
+- `blackjack`: Two overlapping playing cards fanned out — the front one an Ace of Hearts, the back one a 2.
+- `bob`: A man with a red mohawk and a black leather vest sits with his arms crossed.
+- `bomb-defuser`: A classic round black bomb with a lit yellow fuse spark, next to a tracked bomb-disposal robot with a camera arm.
+- `book-store`: A multi-storey brick shop with a "BOOK STORE" sign and a pink tree beside it.
+- `booking-up-for-beauty`: A person in a spa treatment: white face mask and a mint-green towel wrapped as a head turban.
+- `booleans`: Two large circles side by side — the left one an empty purple outline, the right one filled solid purple. Represents true/false.
+- `bottle-song`: Two green bottles stand upright and a third lies on its side on a sandy ground.
+- `boutique-inventory`: A two-storey stone boutique storefront with arched windows and clothing displays, small tree at the left.
+- `boutique-inventory-improvements`: A two-storey stone boutique storefront with arched windows and clothing displays, with a large green upward-trending arrow rising behind it.
+- `boutique-suggestions`: A two-storey stone boutique storefront with arched windows and clothing displays, with a glowing yellow lightbulb at the upper right.
+- `bowling`: Two white bowling pins stand beside a yellow bowling ball.
+- `bracket-push`: A single oversized pair of purple square brackets `[ ]` enclosing empty space.
+- `bread-and-potions`: A cut loaf of white bread with slices beside a round-bottomed potion flask of red liquid with a cork stopper.
+- `building-telemetry`: A red-and-black quad bike (ATV) cresting a brown dirt mound dotted with small green hills.
+- `calculator-conundrum`: A grey pocket calculator with a blue display, grey keypad and one red and one green key.
+- `camicia`: A fan of playing cards shows a king of hearts in the middle between a red and a blue card.
+- `captains-log`: A dark-haired officer in a blue Starfleet-style uniform giving a Vulcan salute, with a starship and starfield behind.
+- `car-purchase`: A hand holding out folded green banknotes above a small red car.
+- `card-tricks`: A blonde magician in a red cape and grey skirt, hovering with playing cards (Ace of Hearts, 2) and white card shapes circling her.
+- `cars-assemble`: A yellow robotic arm above a red car body on a grey roller conveyor (same scene as `assembly-line`).
+- `census`: A stack of forms with checkboxes and ruled lines, with a black-and-yellow fountain pen filling them in.
+- `change`: A cash register prints a receipt, with a few coins and a green banknote beside it.
+- `character-study`: A cyan cartoon octopus with one large eye, beneath a large dark-navy serif "Aa".
+- `cheese-club`: A wedge of yellow Swiss cheese with orange holes beneath a speech bubble holding a five-star rating.
+- `chessboard`: An empty wooden chessboard in perspective, light and dark brown squares, on a tan ground.
+- `circular-buffer`: A thick ring is split into rainbow-coloured segments.
+- `circus-acts`: An acrobat with red hair, a lilac top and blue-striped shorts doing a handstand on a blue gym mat, with red aerial silks hanging from a rig behind; sandy ground.
+- `city-office`: A blue glass-fronted office tower next to a white low-rise block, with small round green trees along the front.
+- `clock`: A round analogue wall clock with a white face and a grey frame.
+- `collatz-conjecture`: The purple expression "3x+1" is written in bold type.
+- `command-dispatcher`: A smiling florist in an apron stands behind a wooden counter and holds a bouquet, with flowers in vases beside her.
+- `community-garden`: A garden scene: sun and cloud, white picket fence, a red wheelbarrow of soil, flowering shrubs and a blue watering can.
+- `complex-numbers`: The purple expression "a+b*i" is written in bold type.
+- `connect`: A map-like blue grid of connected nodes has a red circle at one end.
+- `coordinate-transformation`: A desktop monitor displaying a design/analytics canvas with a pie chart and coloured rectangles.
+- `cricket-oval`: A blonde cricketer in whites, cap and batting pads holding a bat beside a set of stumps, with a green-roofed pavilion with a clock tower and pennants behind.
+- `crypto-square`: A document is wrapped in a chain with a yellow padlock.
+- `csv-builder`: A white document sheet with a folded corner, filled with a table whose first column of cells is green.
+- `custom-set`: Purple curly braces surround a small group of purple hexagons.
+- `custom-signs`: An empty blackboard/chalkboard in a wooden frame, hanging from a cord.
+- `dancing-dots`: A browser window containing a graphics editor: a smiling face on a white canvas with a colour swatch palette down the right side.
+- `darts`: A red and white dartboard on a wooden stand has two darts stuck in it.
+- `date-parser`: A wall calendar with a red header, spiral binding and several coloured highlighted days, one page curling.
+- `decimal`: A single solid circle with a blue-to-purple gradient, centred.
+- `developer-privileges`: A woman in a pink top behind a blue laptop showing a masked password, with a yellow padlock beside her.
+- `diamond`: A large blue diamond sits between a pink and a yellow gem, with white sparkles above.
+- `die`: Two red dice shown face-on, five pips and three pips.
+- `difference-of-squares`: A teacher in a pink outfit and purple headscarf stands beside a board that reads "Σ n²".
+- `diffie-hellman`: Two yellow keys side by side.
+- `directory-indexer`: A red squirrel holds up a yellow folder beside a tree with drawers in its trunk.
+- `dna-encoding`: A stylised teal-and-blue DNA double helix, drawn as two interlocking curved ribbons with small nodes.
+- `dnd-character`: A green dragon breathes fire at a small knight with a shield.
+- `doctor-data`: A dark grey three-unit server rack with green and blue status lights, a red heart bearing a white medical cross at its lower right, and gold sparkles.
+- `documented-lasagna`: A white kitchen oven with an orange-glowing window, with a white document sheet overlapping its top-right corner.
+- `dominoes`: Three white dominoes with black dots lie at angles on the blue circle.
+- `dot-dsl`: The words "DOT DSL" are written in large bold purple capitals on two lines.
+- `doubly-linked-list`: Four coral/orange circles in a horizontal row, joined by short connecting bars.
+- `dragons-descendants`: A large green dragon with yellow wings walking ahead of two smaller dragons — one red, one blue — in a line, drawn in a looser line-art style.
+- `dungeons-and-dragons`: A green dragon with outspread wings breathing a plume of yellow-orange fire.
+- `eight-queens`: Eight dark chess queens arranged in two rows of four, filling the circle.
+- `election-day`: A neoclassical government building with columns, a pediment and a flag, with an open yellow book and a red door.
+- `eliuds-eggs`: Two white eggs sit in a woven nest.
+- `elons-toys`: A red electric car seen head-on with a yellow lightning bolt above it.
+- `elyses-analytic-enchantments`: A blonde magician in a red cape, arms spread, floating with white playing cards circling her.
+- `elyses-enchantments`: Identical magician-and-cards illustration to `elyses-analytic-enchantments`.
+- `elyses-transformative-enchantments`: Identical magician-and-cards illustration again.
+- `emoji-times`: Three overlapping round analogue clock faces in a row, each showing a different time.
+- `equilateral-triangle`: A single yellow downward-pointing equilateral triangle with a soft shadow.
+- `error-handling`: A laptop shows a red cross, with a sad blue browser window above it.
+- `errors`: A browser window with a red body panel and a large white ✕ across it.
+- `etl`: Two blue-faced robots stand side by side, linked by green arrows that form a cycle.
+- `exercism-matrix`: A dark circle of green *Matrix*-style falling code, with the white Exercism logo — a smile between curly braces `{ ‿ }` — in the centre.
+- `faceid-2`: A blond person's face inside green corner brackets (face-scan framing) with a large green check mark.
+- `factory-sensors`: A round wall thermostat dial, dark bezel with an orange face reading 21 and a leaf indicator.
+- `fibonacci-iterator`: A golden-ratio spiral drawn over a yellow Fibonacci rectangle grid, with small dots and a crosshair around it.
+- `file-sniffer`: A face in profile with yellow hair and closed eyes, nose to a white document marked with a large "T" and text lines — literally sniffing a file.
+- `fizz-buzz`: The words Fizz Buzz in bold purple monospace on two lines.
+- `fizzy`: Identical bold purple Fizz Buzz wordmark.
+- `flatten-array`: A purple flat box is squeezed from above and below by two purple arrows.
+- `flower-field`: A large yellow flower with green leaves grows in a field.
+- `food-chain`: An elderly woman with grey hair looks worried, with a fly flying beside her.
+- `football-match-reports`: A bearded pundit in a striped shirt pointing at a green tactics board showing a pitch and player positions.
+- `forth`: A robot sits at a keyboard and screen that shows code.
+- `freelancer-rates`: A person at a wooden desk with a laptop and monitor, a potted plant beside them.
+- `fruit-picker`: A pile of fruit — pineapple, watermelon slice, apple, pear, orange and grapes.
+- `futures`: A grey-suited figure with a blank face and antenna, overlaid with green and red candlestick trading charts and trend lines.
+- `game-of-life`: A grid of cells has a few green squares in a small pattern.
+- `german-sysadmin`: The German flag on a pole beside a grey keyboard, with a hand setting down a cup of coffee.
+- `gigasecond`: A gold stopwatch with a gear inside it.
+- `go-counting`: A wooden Go board with black and white stones.
+- `grade-school`: A yellow school bus with children visible at the windows.
+- `grade-stats`: A document listing the grades A (green), B (yellow) and C (red), each beside a coloured bar of a different length.
+- `grains`: A yellow ear of corn with green husks.
+- `grep`: A laptop with a magnifying glass held over its screen.
+- `gross-store`: A person in a green apron carrying shopping bags in front of a green-awninged corner shop.
+- `guessing-game`: Two overlapping white discs — one with a blue question mark, one with a blue numeral 5.
+- `hamming`: A blue and green strand of DNA twists across the circle.
+- `hangman`: A purple gallows is drawn above the partly filled word "S _ _ _ K".
+- `health-statistics`: A large red heart with a white medical cross, with a small green/orange/red bar chart in front of it.
+- `hello-world`: A globe shows green continents, trees and a mountain, with small clouds around it.
+- `hexadecimal`: A colour wheel is divided into many coloured segments.
+- `high-school-sweethearts`: A young couple standing arm in arm, surrounded by red hearts.
+- `high-score`: A blue arcade scoreboard on a post, showing 1 and 0 in framed digit panels with lamps above.
+- `high-score-board`: Identical arcade scoreboard illustration to `high-score`.
+- `high-scores`: A clipboard holds a list with coloured bullet points.
+- `house`: A builder in a hard hat and orange vest carries planks beside a house frame.
+- `hyper-optimized-telemetry`: A red-and-black quad bike on a brown dirt mound (same scene as `building-telemetry`).
+- `hyperia-forex`: A white robot holding up a gold euro coin and a gold dollar coin, with a green exchange arrow arcing between them.
+- `hyperinflation-hits-hyperia`: A man in a lab coat swinging a butterfly net at green banknotes flying away on little wings.
+- `identifier-validator`: A smiling woman in a teal waistcoat at a wooden counter, holding a magnifying glass over a paper tag, with a tray of green-ticked tags on one side and a red rubber stamp on the other.
+- `in-place-mutator`: A robot arm works on a cardboard box with a yellow "1" label on it.
+- `instruments-of-texas`: A hand holding a grey pocket calculator with a blue display.
+- `interest-is-interesting`: A plant sprouting from a pile of gold coins, its blue leaves supporting a round coin with a dollar sign.
+- `intergalactic-transmission`: A satellite dish points at a purple galaxy in the sky.
+- `international-calling-connoisseur`: A red telephone handset with blue signal/ring waves radiating from it and a curled cord.
+- `inventory-management`: Two stacked cardboard boxes beside a clipboard tallying a blue gem (III), a wooden log (II) and a grey rock (I).
+- `isbn-verifier`: A white card with a black barcode on the blue circle.
+- `island-ferry`: A white-and-blue passenger ferry with a red pennant moored at a wooden pier, a coconut palm on a sandy islet to the left and a timetable board with a clock face on posts to the right.
+- `isogram`: A bearded lumberjack in a red plaid shirt carries an axe, with a stack of logs beside him.
+- `itab-aggregation`: A small spreadsheet table with a green first column, flanked by dashed-outline placeholder cells at opposite corners.
+- `itab-basics`: A single plain spreadsheet table with a green first column.
+- `itab-combination`: Two identical small green-columned tables side by side.
+- `itab-nesting`: A framed box containing several overlapping stacked green-columned tables.
+- `jedliks-toys`: A red remote-control toy car with an antenna, below a battery showing three of four green charge bars.
+- `joiners-journey`: A wooden workbench holding a labelled plank, with a red-handled hand saw cutting off its end and sawdust falling.
+- `killer-sudoku-helper`: A sudoku grid has dashed outlined groups with small sum numbers in the corners and a few large digits.
+- `kindergarten-garden`: A green plant grows in a pot with a smiling face.
+- `kitchen-calculator`: A baker in an apron holding a rolling pin in front of a bakery rack of loaves and pastries.
+- `knapsack`: A climber in a pink helmet holds an ice axe in front of a mountain, with a small cloud and sun above.
+- `kv-store-server`: A smiling shop assistant in a red waistcoat stands behind a counter with clothes hanging on a rail.
+- `land-grab-in-space`: An astronaut with a jetpack floating above a lunar surface where a striped flag is planted, with Earth in the sky behind, on a deep blue circle.
+- `language-list`: Four programming-language logos in hexagon tiles: Clojure, Haskell, the Elm tangram, and a red cartoon-creature logo.
+- `largest-series-product`: The purple expression "7*2*8" sits above the number "71208".
+- `larrys-winning-checker`: A dark red-framed board game with a chequered grid and scattered red, white and orange pieces.
+- `lasagna`: A white kitchen oven with an orange-glowing window and a control panel with a blue display.
+- `lasagna-master`: A white kitchen oven with an orange-glowing window stands behind a green-eared character in a brown robe.
+- `last-will`: A legal document with a red rosette seal and a hand signing it with a red pen.
+- `leap`: A wall calendar with a red exclamation mark in a speech bubble.
+- `ledger`: A grey printer prints a page.
+- `lens-person`: A camera lens with a blue centre.
+- `library-fees`: A woman in glasses and a purple top behind a tall stack of coloured books.
+- `lighthouse-keeper`: A woman in a lilac hijab and red patterned jumper peers through a yellow brass telescope beside a triple window looking out on a red ship and a sailboat, an open book on a desk below.
+- `line-up`: Two yellow tickets, the top one printed with "162nd".
+- `linked-list`: Four red and orange circles are joined in a row.
+- `list-ops`: A notepad has a grey gear in its corner.
+- `log-levels`: A stack of cut wooden logs with a bow saw resting against them.
+- `logs-logs-logs`: A larger stack of cut logs with a bow saw — same motif, wider pile.
+- `low-power-embedded-game`: A grey handheld game console with a green screen, D-pad and two round buttons.
+- `lucky-numbers`: The digits 1441 in large bold purple monospace.
+- `luhn`: A blue credit card with a chip and a magnetic strip.
+- `macros`: The word Macros in bold purple monospace.
+- `magazine-cutout`: An open magazine with red covers, showing a photo of mountains and coloured chart bars across the spread.
+- `magician-in-training`: A blonde magician in a red cape, arms spread, floating with white cards circling her.
+- `maps`: A red map pin dropped on a green-and-white street map, with two smaller pins behind it.
+- `markdown`: A purple rounded square holds the Markdown logo with the letter M and a down arrow.
+- `mask-credit-card`: A blue credit card with masked digits, partly covered by a large yellow padlock.
+- `master-mixologist`: A bartender in a striped shirt at a bar counter, bottles lined up on the shelves behind.
+- `matching-brackets`: Purple square brackets surround purple curly braces.
+- `matrix`: A hooded figure in dark sunglasses stands in front of falling green code.
+- `mazy-mice`: A grey mouse and a wedge of Swiss cheese at the foot of a square white maze.
+- `meetup`: A man and a woman stand at a table with drinks, with a wall clock above them.
+- `mensch-aergere-dich-nicht`: The *Ludo*-style board game viewed from above: four coloured home corners (green, orange, red, blue) with pieces, on a tan board.
+- `messy-downloads`: Loose papers and yellow folders pile up around a green box with a red ribbon.
+- `meteorology`: A grey rain cloud with blue raindrops and a yellow lightning bolt.
+- `micro-blog`: The word "twitt" is written in bold light-blue lettering.
+- `microwave`: A grey microwave oven with a blue-tinted door, a yellow bowl of food with a spoon in front.
+- `middleware-chain`: Two small robots, a green shield and a yellow notebook stand on a wooden table.
+- `minesweeper`: A white sea mine with spikes and a blue ring around it.
+- `minima`: The words Local Minima in bold purple monospace on two lines.
+- `missing-number`: A vertical column of four numbered discs — 1, a red ?, 3, 4.
+- `mixed-juices`: A tall cocktail glass with a black straw beside a pineapple, orange slices and grapes.
+- `mosaic-mischief`: A black-and-blue magpie holding a blue tile in its beak beside a framed 4×4 grid of red, blue and yellow tiles with one dark gap; loose pink, green and orange tiles lie on the ground.
+- `movie-goer`: A red cinema armchair with a tub of popcorn and a drink cup on the armrest.
+- `moviegoer`: Identical red cinema armchair with popcorn and drink.
+- `name-badge`: A blank white name card with a soft shadow, hand-lettered "Tim".
+- `name-badges`: Two overlapping clip-on name badges — the front one has a red header reading `[67]` and hand-lettered "Tim", the back one a blue header and blank lines.
+- `need-for-speed`: A small red car in front of a large speedometer gauge with a green-to-red arc.
+- `netball-ladder`: A blonde girl in a white T-shirt and pink shorts spinning a grey ball on one finger beside a netball ring on a grey stand (no backboard).
+- `new-passport`: A hand holding up a brown passport booklet with a gold eagle crest and the word PASSPORT.
+- `newsletter`: A brown envelope with a button-and-string closure, a white letter sheet emerging from it.
+- `nth-prime`: The purple text "Nth prime" is written in bold type.
+- `nucleotide-codons`: Three vertical bars of green, blue and yellow stand above the letters "A U G".
+- `nucleotide-count`: A blue and green strand of DNA on the blue circle.
+- `nullability`: A blank white card with hand-lettered "Tim" — same card as `name-badge`.
+- `numbers`: The digits 528 in large bold yellow rounded type.
+- `object-relational-mapping`: Two blue-screened robots facing each other, joined by a green cable, with a green recycle/sync arrow loop above.
+- `ocr-numbers`: A phone screen scanning a page shows a large number "1" inside the scan frame.
+- `octal`: The number "1735263" is written in yellow on the blue circle.
+- `ordinal-numbers`: A large bold yellow 1st with the "st" raised as a superscript.
+- `orm-in-one-go`: Identical twin-robot-and-sync-loop illustration to `object-relational-mapping`.
+- `ozans-playlist`: A red car seen from behind with a speech/thought bubble containing yellow musical notes.
+- `paasio`: A desktop monitor shows a bar chart, with a white mug beside it.
+- `pacman-rules`: A beige retro desktop computer and keyboard, the CRT screen showing a Pac-Man character and a row of dots.
+- `pal-picker`: A grey Siamese-style cat face beside a brown-and-white dog face, side by side.
+- `palindrome-products`: The number "121" is written in bold purple type.
+- `pangram`: An orange fox sits and looks to the side.
+- `parallel-letter-frequency`: Two purple arrows point right in parallel.
+- `parsing-log-files`: A stack of cut wooden logs with a bow saw (same motif as `log-levels`).
+- `party-robot`: A small blue-screened robot holding a bunch of green, blue, yellow and red balloons.
+- `pascals-triangle`: A yellow triangle points downwards.
+- `perfect-numbers`: A person sits cross-legged and thinks, with a light bulb in a thought bubble.
+- `phone-number`: An address book with a phone symbol on its cover and coloured tabs on its edge.
+- `phone-number-analysis`: A cream spiral-bound address book with a telephone handset symbol on the cover and coloured index tabs.
+- `piecing-it-together`: Four jigsaw pieces in blue, yellow, pink and green fit together into a square.
+- `pig-latin`: A card shows the words "pig latin" and below them "igpay atinlay".
+- `pipeline-filter`: A hand drops shapes into a teal machine on a table, with coloured trays beside it.
+- `pipeline-runner`: A woman in a cream outfit holds out her arm with a hawk perched on it.
+- `pizza-order`: A whole pepperoni pizza seen from above, one slice pulled away with stretching cheese.
+- `pizza-pricing`: Identical whole-pizza-with-pulled-slice illustration.
+- `pizza-slices`: A single pepperoni slice lifted, with long strands of stretching cheese trailing below.
+- `poetry-club`: A brick-fronted club building with a "POETRY CLUB" sign, pink blossom tree beside it.
+- `poetry-club-door-policy`: A brick-fronted club building with a "POETRY CLUB" sign and a pink blossom tree beside it.
+- `point-mutations`: A blue and green strand of DNA on the blue circle.
+- `poker`: Three playing cards fan out, with the ace of hearts at the front.
+- `pop-count`: Two pale eggs in a woven brown nest.
+- `pov`: A white hub circle connects with purple lines to five smaller circles.
+- `power-of-troy`: A gold amulet set with a faceted purple gem, hanging from a brown cord, with white sparkles around it.
+- `prime-factors`: The words "Prime factors" are written in bold purple type on two lines.
+- `prime-number`: The words Prime number in bold purple monospace on two lines.
+- `prism`: A laser on a stand shines a red beam through two glass prisms.
+- `promises`: A purple line-art hand with a finger raised, as in a pinky-promise gesture.
+- `protein-translation`: Green and red butterfly-shaped molecules float with small coloured flecks around them.
+- `proverb`: A sandy-coloured castle with towers and a red door stands on a green hill.
+- `pythagorean-triplet`: A wooden set square triangle.
+- `quayside-crew`: A dock worker in white overalls and a red shirt on a quay beside wooden crates, with a crane hook lowering another crate and a blue-hulled cargo ship behind.
+- `queen-attack`: An elderly woman with glasses sits at a chessboard with a few chess pieces.
+- `rail-fence-cipher`: A white picket fence crosses the blue circle.
+- `raindrops`: A single drop falls towards blue water with ripples.
+- `rational-numbers`: A wooden abacus with coloured beads.
+- `react`: A white spreadsheet page has a green grid in the middle.
+- `rectangles`: A dotted rectangle with corner handles has a green plus sign at its corner.
+- `recursive-functions`: A purple line diagram: a diamond containing f(x) with an input arrow on the left, an output arrow on the right, and a circular arrow looping back underneath.
+- `recycling-robot`: A robot with a blue screen face and smiling eyes holding a green glass bottle in one hand and a red can in the other, under a green recycling symbol.
+- `red-vs-blue-darwin-style`: Two spiked battle-bots on tracks charging each other, buzz-saw blades raised.
+- `regular-chatbot`: Two chat bubbles stacked: an upper one with a person avatar, a lower one with a blue robot avatar.
+- `relative-distance`: A family tree shows a crowned yellow figure at the top, purple circles below, and pink and purple circles below those, with a red heart in the middle.
+- `remote-control-cleanup`: A woman in an orange jumpsuit holding a pressure-washer wand beside a red car, with a blue washer unit at her feet.
+- `remote-control-competition`: A red-and-black quad bike on a brown dirt mound (same scene as `building-telemetry`).
+- `resistor-color`: A white circle holds one red dot.
+- `resistor-color-duo`: A white circle holds a red dot above a blue dot.
+- `resistor-color-tolerance`: A white circle holds red, blue, green and orange dots, with a small sparkle.
+- `resistor-color-trio`: A white circle holds a red dot above a yellow dot and a blue dot.
+- `rest-api`: A grey server in the middle is joined by thin lines to six blue browser windows around it.
+- `reverse-string`: Two hands hold a red string stretched between them in a cat's cradle.
+- `rle`: The letters RLE in large bold purple type.
+- `rna-transcription`: A blue and green strand of DNA on the blue circle.
+- `robot-name`: A round robot head with a blue face and a white body.
+- `robot-simulator`: A yellow robot arm lifts a red car on a conveyor belt.
+- `role-playing-game`: A blue-robed white-bearded wizard with a staff, standing beside a grey stone tower with a red conical roof.
+- `roll-the-die`: A blue-robed white-bearded wizard casting a spell, with a yellow star-burst of magic coming from his staff.
+- `roman-numerals`: The roman numeral "VII" is written in dark navy serif type.
+- `rotational-cipher`: A barcode card has two curved arrows around it that form a cycle.
+- `route-matcher`: A blond person with glasses sits behind a green table that shows numbered cards and tiles.
+- `rpn-calculator`: A four-panel grid of calculator operators: green +, red −, blue × and yellow =.
+- `run-length-encoding`: The letters "RLE" are written in bold purple type.
+- `saddle-points`: A brown leather horse saddle.
+- `safe-macro-expander`: A man in a green waistcoat stands behind a desk with a ticket, a document and a small rocket under a glass dome.
+- `salary-calculator`: A grey calculator standing on and behind stacks of green dollar bills.
+- `santas-helper`: A red Santa hat with a white fur brim and pompom.
+- `satellite`: Two yellow satellites float in space on a dark blue circle with sparkles.
+- `save-the-cow`: A black and white cow floats up inside a yellow beam from a flying saucer.
+- `savings-account`: A bank teller in a suit behind a wooden counter with a monitor and a large gold coin, with a rope queue barrier in front.
+- `say`: Two speech bubbles hold a person's picture and a robot's picture.
+- `scale-generator`: Sheets of music with notes sit on top of each other.
+- `scope-guard`: A scientist in a white coat holds flasks of blue liquid behind a lab bench.
+- `scrabble-score`: Four wooden tiles spell "WORD" in a square, each with a small point value.
+- `scratchpad`: A yellow spiral-bound notepad with wavy lines of writing, a blue pencil writing on it and a pink eraser beside some crumbs, on a brown desk.
+- `secret-agent`: A round steel bank-vault door with a spoked handle, and a blue plaque reading UMBRA.
+- `secret-handshake`: A human hand and a robot hand shake.
+- `secrets`: A stack of white documents wrapped in a chain and fastened with a yellow padlock.
+- `secure-munchester-united`: A white desktop printer with a printed page emerging from the top.
+- `semi-structured-logs`: A stack of cut wooden logs with a bow saw (same motif as `log-levels`).
+- `series`: The number "49142" is written in bold purple type.
+- `sgf-parsing`: A red ball sits on a diamond-shaped grid.
+- `shopping`: A person in a grey jacket carrying multiple coloured shopping bags in front of a striped-awning shopfront.
+- `short-fibonacci`: A purple line-art golden spiral over a Fibonacci rectangle grid, with small dots and a plus mark.
+- `sieve`: A yellow funnel with sheets of paper dropping into it.
+- `signal-flags`: A girl in a white T-shirt and blue shorts hauls a halyard on a ship's flagpole flying a red pennant and two square signal flags, with a life ring at the rail and an open flag-case on the deck.
+- `simple-calculator`: A grey pocket calculator with a blue display and one red and one green key.
+- `simple-cipher`: A wooden abacus with coloured beads.
+- `simple-linked-list`: Two grey chain links hook together.
+- `slices`: A pepperoni pizza slice with long strands of stretching cheese (same as `pizza-slices`).
+- `socks-and-sexprs`: A blue-skinned character with white hair and horns holding a small object, before a large gold ring on a pink-and-purple circle.
+- `sorting-room`: A grey warehouse hand-trolley loaded with stacked cardboard boxes.
+- `space-age`: A smiling man in a blue Starfleet-style uniform waves in front of a spaceship on a deep blue circle with stars.
+- `speedywagon`: A white Greek column with a grey electronic device strapped around it — red button and antenna with a yellow tip — broadcasting blue signal waves.
+- `spiral-matrix`: A blue spiral swirls into the centre of the circle.
+- `split-second-stopwatch`: An orange stopwatch has a face split into red, yellow, green and blue sections.
+- `square-root`: A purple square root sign is drawn with an x under it.
+- `squeaky-clean`: A white-and-grey robot pushing a blue upright vacuum cleaner.
+- `stage-heralding`: A wooden lectern/podium with a yellow crest on the front and a microphone on top.
+- `state-of-tic-tac-toe`: An older man in a suit sits behind a checkered board.
+- `strain`: A hand pours water from a kettle onto a coffee filter over a glass jug, with a mug and a small plant beside them.
+- `strings`: Two open hands, palms up, with a red cat's-cradle string looped between the fingers.
+- `strings-package`: A sealed cardboard shipping box with tape and a barcode label.
+- `sublist`: Two sheets of paper have ticks and squiggly lines on them.
+- `sum-of-multiples`: Four tiles in a grid show a green plus, a red minus, a blue multiplication sign and a yellow equals sign.
+- `swift-scheduling`: A calendar with coloured cells has a yellow lightning bolt across its corner.
+- `take-a-number`: A purple 7, a left-pointing arrow, and a purple 8 — a number being decremented/queued.
+- `template-escaper`: A woman in blue dungarees holding up a yellow sign with three white stars, beside a wooden bench with a white card of three dark-blue stars, a tin of blue paint and a brush.
+- `the-farm`: A farmer in blue overalls standing beside a yellow tractor.
+- `the-weather-in-deather`: A red-bulbed thermometer with a yellow sun above it.
+- `tim-from-marketing`: A blank white card with hand-lettered "Tim" — same card as `name-badge`.
+- `time`: A person in a shirt and red tie holding a large red alarm clock over their head, with motion marks around it.
+- `tisbury-treasure-hunt`: A pirate in a tricorn hat brandishing a cutlass beside a red flag, an open treasure chest and gold coins on sand.
+- `top-secret`: A man in a tuxedo and dark glasses with an earpiece carries a tray of champagne flutes beside a waiter in a waistcoat and bow tie.
+- `tournament`: A girl in a purple top stands beside a football goal, with a ball and a traffic cone.
+- `tracks-on-tracks-on-tracks`: A yellow-and-grey locomotive pulling a green flatbed freight wagon along a track.
+- `train-driver`: A train driver in a blue cap, blue overalls and a red shirt standing in front of a yellow diesel locomotive pulling a green wagon.
+- `tram`: A blue-and-white tram with its pantograph touching an overhead wire, on a straight track. Drawn with heavier black outlines than most icons.
+- `translation-service`: A blue-screened robot with two flashcards above it — a yellow A and a green 文 (translation symbols).
+- `transpose`: The letters "ABC" over "DE" are written in purple type.
+- `treasure-chest`: An open wooden chest overflowing with gold coins, a blue diamond and a pink diamond, with sparkles around it and loose coins beside it.
+- `tree-building`: A whiteboard shows a tree diagram of a blue box connected to three green boxes.
+- `triangle`: A blue triangle points downwards.
+- `trinary`: The number "102012" is written in bold purple type.
+- `troupe-routines`: Two dancers under a mirror ball — a blond man in a purple disco suit pointing upwards and a woman in a flowing yellow dress.
+- `twelve-days`: Three baubles in red, yellow and blue hang with sparkles around them.
+- `two-bucket`: A yellow bucket tips and pours yellow liquid.
+- `two-fer`: A man and a woman stand side by side, each holding a jigsaw piece, one red and one yellow.
+- `two-product-production-decision`: An industrial factory complex: red-and-white striped chimneys, saw-tooth roofs and pipework, with a smoke puff.
+- `uri-inspector`: A man with glasses holds scissors and a green film strip over a desk, with a film reel beside him.
+- `valentines-day`: A bunch of heart-shaped balloons on strings — cyan, pink, yellow and green — with small red hearts floating around.
+- `variable-length-quantity`: A tree diagram has an orange circle at the top, joined to red and orange circles below.
+- `vehicle-purchase`: A hand holding out folded green banknotes above a small red car (same as `car-purchase`).
+- `weather-forecast`: A weather presenter in a white coat pointing with a stick at a forecast board showing 20° and 21° with rain clouds.
+- `weather-report`: A rain cloud with a sun behind it, and a document showing a table in front.
+- `weighing-machine`: A pair of bare feet standing on a round white bathroom scale with a red needle.
+- `welcome-to-tech-palace`: A shopping-mall/electronics store with a yellow LED "TECH" sign, glass frontage, cars parked outside and a shopping-cart sign.
+- `windowing-system`: Three cascading blue browser/application windows stacked in front of one another.
+- `wine-cellar`: A green wine bottle tipped over, pouring a golden drop into three filled white-wine glasses on a tan surface.
+- `wizards-and-warriors`: A bearded wizard in a pointed hat with a staff, beside an armoured warrior with a sword and round shield.
+- `wizards-and-warriors-2`: A bearded wizard in a pointed hat and an armoured warrior with a sword and round shield stand side by side, with a purple numeral 2 in a white badge at the upper right.
+- `word-count`: A white page has a blue "W" Word icon.
+- `word-search`: A page of text has a magnifying glass held over it.
+- `wordy`: The word "Wordy" is written in yellow type with a dark outline.
+- `xorcism`: The word xorcism in bold purple monospace lowercase.
+- `yacht`: An orange sailing boat with a yellow and white striped sail floats on blue water, with a yellow sun above.
+- `zebra-puzzle`: A cute zebra wears a small top hat.
+- `zero-value`: A single large bold purple 0.
+- `zipper`: A beige file has a zip down its middle.
