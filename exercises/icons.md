@@ -181,6 +181,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `lens-person`: A grey camera lens with a bright blue glass centre.
 - `library-fees`: A woman in glasses and a purple top behind a tall stack of coloured books.
 - `lighthouse-keeper`: A woman in a lilac hijab and red patterned jumper peers through a yellow brass telescope beside a triple window looking out on a red ship and a sailboat, an open book on a desk below.
+- `lighthouse-logbook`: An open logbook with red covers on a wooden desk, a white quill writing a new line in it, a brass oil lamp beside it, and a window behind looking out on a red-and-white lighthouse above a blue sea.
 - `line-up`: Two yellow tickets, the top one printed with "162nd".
 - `linked-list`: Four red and orange circles are joined in a row.
 - `list-ops`: A notepad has a grey gear in its corner.
