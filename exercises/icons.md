@@ -239,6 +239,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `pangram`: An orange fox sits and looks to the side.
 - `parallel-letter-frequency`: Two purple arrows point right in parallel.
 - `parsing-log-files`: A stack of cut wooden logs with a bow saw (same motif as `log-levels`).
+- `party-invitations`: A stack of cream invitation cards with wavy lines of writing on a wooden table, one card sliding into a red envelope, with a purple party hat and scattered confetti behind them.
 - `party-robot`: A small blue-screened robot holding a bunch of green, blue, yellow and red balloons.
 - `pascals-triangle`: A yellow triangle points downwards.
 - `perfect-numbers`: A person sits cross-legged and thinks, with a light bulb in a thought bubble.
