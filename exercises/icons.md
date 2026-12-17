@@ -352,6 +352,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `tisbury-treasure-hunt`: A pirate in a tricorn hat brandishing a cutlass beside a red flag, an open treasure chest and gold coins on sand.
 - `top-secret`: A man in a tuxedo and dark glasses with an earpiece carries a tray of champagne flutes beside a waiter in a waistcoat and bow tie.
 - `tournament`: A girl in a purple top stands beside a football goal, with a ball and a traffic cone.
+- `tracking-turntable`: A record player with a pale wooden base on a wooden table, with a black record and red label under a grey frame; a silver needle hangs from a blue carriage where the frame's two rails cross, and a curved yellow arrow shows the record turning.
 - `tracks-on-tracks-on-tracks`: A yellow-and-grey locomotive pulling a green flatbed freight wagon along a track.
 - `train-driver`: A train driver in a blue cap, blue overalls and a red shirt standing in front of a yellow diesel locomotive pulling a green wagon.
 - `trait-composer`: A yellow duck in red diving goggles and blue swim fins spreads large white wings on a pond bank, between two wooden medallions marked with a blue wave and a white wing.
