@@ -112,6 +112,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `exercism-matrix`: A dark circle of green *Matrix*-style falling code, with the white Exercism logo — a smile between curly braces `{ ‿ }` — in the centre.
 - `faceid-2`: A blond person's face inside green corner brackets (face-scan framing) with a large green check mark.
 - `factory-sensors`: A round wall thermostat dial, dark bezel with an orange face reading 21 and a leaf indicator.
+- `fft`: A sound engineer in large red headphones stands at a grey mixing desk, pushing up one of a row of coloured sliders, with a black studio loudspeaker beside the desk.
 - `fibonacci-iterator`: A golden-ratio spiral drawn over a yellow Fibonacci rectangle grid, with small dots and a crosshair around it.
 - `file-sniffer`: A face in profile with yellow hair and closed eyes, nose to a white document marked with a large "T" and text lines — literally sniffing a file.
 - `fizz-buzz`: The words Fizz Buzz in bold purple monospace on two lines.
