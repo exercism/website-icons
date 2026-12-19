@@ -20,10 +20,10 @@ Note this file is auto-generated. To re-generate, run `create_icon_gallery.pl` i
 |pharo-smalltalk.svg<br />![pharo-smalltalk](pharo-smalltalk.svg)|phix.svg<br />![phix](phix.svg)|php.svg<br />![php](php.svg)|plsql.svg<br />![plsql](plsql.svg)|pony.svg<br />![pony](pony.svg)|
 |powershell.svg<br />![powershell](powershell.svg)|prolog.svg<br />![prolog](prolog.svg)|purescript.svg<br />![purescript](purescript.svg)|pyret.svg<br />![pyret](pyret.svg)|python.svg<br />![python](python.svg)|
 |qsharp.svg<br />![qsharp](qsharp.svg)|r.svg<br />![r](r.svg)|racket.svg<br />![racket](racket.svg)|raku.svg<br />![raku](raku.svg)|reasonml.svg<br />![reasonml](reasonml.svg)|
-|red.svg<br />![red](red.svg)|rescript.svg<br />![rescript](rescript.svg)|research_experiment_1.svg<br />![research_experiment_1](research_experiment_1.svg)|risc-v.svg<br />![risc-v](risc-v.svg)|roc.svg<br />![roc](roc.svg)|
-|ruby.svg<br />![ruby](ruby.svg)|rust.svg<br />![rust](rust.svg)|sather.svg<br />![sather](sather.svg)|scala.svg<br />![scala](scala.svg)|scheme.svg<br />![scheme](scheme.svg)|
-|sed.svg<br />![sed](sed.svg)|shen.svg<br />![shen](shen.svg)|sml.svg<br />![sml](sml.svg)|solidity.svg<br />![solidity](solidity.svg)|sqlite.svg<br />![sqlite](sqlite.svg)|
-|swift.svg<br />![swift](swift.svg)|systemverilog.svg<br />![systemverilog](systemverilog.svg)|tcl.svg<br />![tcl](tcl.svg)|typescript.svg<br />![typescript](typescript.svg)|uiua.svg<br />![uiua](uiua.svg)|
-|unison.svg<br />![unison](unison.svg)|v.svg<br />![v](v.svg)|vb-net.svg<br />![vb-net](vb-net.svg)|vbnet.svg<br />![vbnet](vbnet.svg)|vimscript.svg<br />![vimscript](vimscript.svg)|
-|vlang.svg<br />![vlang](vlang.svg)|wasm.svg<br />![wasm](wasm.svg)|wren.svg<br />![wren](wren.svg)|x86-64-assembly.svg<br />![x86-64-assembly](x86-64-assembly.svg)|yamlscript.svg<br />![yamlscript](yamlscript.svg)|
-|z3.svg<br />![z3](z3.svg)|zig.svg<br />![zig](zig.svg)|
+|red.svg<br />![red](red.svg)|rescript.svg<br />![rescript](rescript.svg)|research_experiment_1.svg<br />![research_experiment_1](research_experiment_1.svg)|rexx.svg<br />![rexx](rexx.svg)|risc-v.svg<br />![risc-v](risc-v.svg)|
+|roc.svg<br />![roc](roc.svg)|ruby.svg<br />![ruby](ruby.svg)|rust.svg<br />![rust](rust.svg)|sather.svg<br />![sather](sather.svg)|scala.svg<br />![scala](scala.svg)|
+|scheme.svg<br />![scheme](scheme.svg)|sed.svg<br />![sed](sed.svg)|shen.svg<br />![shen](shen.svg)|sml.svg<br />![sml](sml.svg)|solidity.svg<br />![solidity](solidity.svg)|
+|sqlite.svg<br />![sqlite](sqlite.svg)|swift.svg<br />![swift](swift.svg)|systemverilog.svg<br />![systemverilog](systemverilog.svg)|tcl.svg<br />![tcl](tcl.svg)|typescript.svg<br />![typescript](typescript.svg)|
+|uiua.svg<br />![uiua](uiua.svg)|unison.svg<br />![unison](unison.svg)|v.svg<br />![v](v.svg)|vb-net.svg<br />![vb-net](vb-net.svg)|vbnet.svg<br />![vbnet](vbnet.svg)|
+|vimscript.svg<br />![vimscript](vimscript.svg)|vlang.svg<br />![vlang](vlang.svg)|wasm.svg<br />![wasm](wasm.svg)|wren.svg<br />![wren](wren.svg)|x86-64-assembly.svg<br />![x86-64-assembly](x86-64-assembly.svg)|
+|yamlscript.svg<br />![yamlscript](yamlscript.svg)|z3.svg<br />![z3](z3.svg)|zig.svg<br />![zig](zig.svg)|
