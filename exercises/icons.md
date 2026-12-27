@@ -303,6 +303,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `run-length-encoding`: The letters "RLE" are written in bold purple type.
 - `saddle-points`: A brown leather horse saddle.
 - `safe-macro-expander`: A clerk slots a blue name tile into a blank on a large letter, with a firework under a glass bell jar beside him.
+- `safe-notes`: A cream-and-grey wall control box with four toggle switches, two up and two down, and a glass-covered red safety switch, above a stack of white note cards on a wooden ledge.
 - `salary-calculator`: A grey calculator standing on and behind stacks of green dollar bills.
 - `santas-helper`: A red Santa hat with a white fur brim and pompom.
 - `satellite`: Two yellow satellites float in space on a dark blue circle with sparkles.
