@@ -65,6 +65,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `circus-acts`: An acrobat with red hair, a lilac top and blue-striped shorts doing a handstand on a blue gym mat, with red aerial silks hanging from a rig behind; sandy ground.
 - `city-office`: A blue glass-fronted office tower next to a white low-rise block, with small round green trees along the front.
 - `clock`: A round analogue wall clock with a white face and a grey frame.
+- `coffee-order`: A takeaway coffee cup with a brown sleeve and a white lid on a wooden café counter, with a milk carton and two ice cubes beside it and an order slip showing three checkboxes, two of them ticked, above two blank boxes.
 - `collatz-conjecture`: The purple expression "3x+1" is written in bold type.
 - `command-dispatcher`: A smiling florist in an apron stands behind a wooden counter and holds a bouquet, with flowers in vases beside her.
 - `community-garden`: A garden scene: sun and cloud, white picket fence, a red wheelbarrow of soil, flowering shrubs and a blue watering can.
