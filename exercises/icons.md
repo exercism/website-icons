@@ -146,6 +146,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `high-score`: A blue arcade scoreboard on a post, showing 1 and 0 in framed digit panels with lamps above.
 - `high-score-board`: Identical arcade scoreboard illustration to `high-score`.
 - `high-scores`: A clipboard holds a list with coloured bullet points.
+- `holiday-snaps`: A woman with a ginger bun, a yellow shirt and blue shorts stands on a beach by a blue sea, holding up a red camera, with three snapshots streaming out from it, each with a blank label under its picture.
 - `house`: A builder in a hard hat and orange vest carries planks beside a house frame.
 - `hyper-optimized-telemetry`: A red-and-black quad bike on a brown dirt mound (same scene as `building-telemetry`).
 - `hyperia-forex`: A white robot holding up a gold euro coin and a gold dollar coin, with a green exchange arrow arcing between them.
