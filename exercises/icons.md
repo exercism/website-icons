@@ -339,6 +339,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `square-root`: A purple square root sign is drawn with an x under it.
 - `squeaky-clean`: A white-and-grey robot pushing a blue upright vacuum cleaner.
 - `stage-heralding`: A wooden lectern/podium with a yellow crest on the front and a microphone on top.
+- `stage-manager`: A stage manager in a dark top and headset stands beside a red curtain with a clipboard in one hand, handing a yellow cue card to a stagehand in a green jacket.
 - `state-of-tic-tac-toe`: An older man in a suit sits behind a checkered board.
 - `strain`: A hand pours water from a kettle onto a coffee filter over a glass jug, with a mug and a small plant beside them.
 - `strings`: Two open hands, palms up, with a red cat's-cradle string looped between the fingers.
