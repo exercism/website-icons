@@ -218,6 +218,7 @@ Each entry gives the icon's slug (the file name without `.svg`) and a short desc
 - `mosaic-mischief`: A black-and-blue magpie holding a blue tile in its beak beside a framed 4×4 grid of red, blue and yellow tiles with one dark gap; loose pink, green and orange tiles lie on the ground.
 - `movie-goer`: A red cinema armchair with a tub of popcorn and a drink cup on the armrest.
 - `moviegoer`: Identical red cinema armchair with popcorn and drink.
+- `museum-audit`: Two stone museum pedestals, one holding an orange terracotta vase and a gold coin and the other a dotted outline of a missing vase, with a silver-rimmed magnifying glass between them and a wooden clipboard of blank tick boxes leaning against the first pedestal.
 - `name-badge`: A blank white name card with a soft shadow, hand-lettered "Tim".
 - `name-badges`: Two overlapping clip-on name badges — the front one has a red header reading `[67]` and hand-lettered "Tim", the back one a blue header and blank lines.
 - `need-for-speed`: A small red car in front of a large speedometer gauge with a green-to-red arc.
